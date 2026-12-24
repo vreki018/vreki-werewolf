@@ -1,6 +1,6 @@
 # หมู่บ้านหมาป่า — ให้ AI เล่นเกม WereWolf เป็นภาษาไทย
 
-เกมจากคลิป **[ChatGPT vs Gemini vs Claude เล่นเกม WereWolf ใครโกหกเนียนสุด](https://www.youtube.com/watch?v=mlVNGYqNbSg)** ของช่อง [VreKi_](https://www.youtube.com/@VreKi_018)
+เกมจากคลิป **[ChatGPT vs Gemini vs Claude เล่นเกม WereWolf ใครโกหกเนียนสุด](https://www.youtube.com/watch?v=mlVNGYqNbSg)** ของช่อง [Vinreki](https://www.youtube.com/channel/UCyfle7166iCvWri8kkIMhOQ)
 แจกตามสัญญาตอนคลิปครบ 10,000 วิว — ขอบคุณทุกคนที่ดูนะ
 
 💬 Discord ของช่อง: https://discord.gg/nZcYBwB5fc
@@ -103,7 +103,7 @@ AI จะเช็คว่าเครื่องขาดอะไร ถา�
 
 ## เครดิต
 
-- เกม: VreKi_ ทำร่วมกับ Claude (Anthropic)
+- เกม: Vinreki ทำร่วมกับ Claude (Anthropic)
 - เสียงประกอบ: ดูรายชื่อและ license ใน [`app/public/sfx/SOURCES.md`](app/public/sfx/SOURCES.md)
 - ฟอนต์: Kanit · Mali · Sarabun จาก Google Fonts (SIL Open Font License)
 - เสียงฟรี: [edge-tts](https://github.com/rany2/edge-tts) (ใช้เสียง Microsoft Edge แบบไม่เป็นทางการ อาจใช้ไม่ได้ในอนาคต)
